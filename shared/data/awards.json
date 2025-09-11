@@ -1,0 +1,61 @@
+{
+  "awards": [
+    {
+      "year": 2019,
+      "name": "Pfizer Research Prize",
+      "category": "Clinical Research",
+      "description": "Prestigious award for outstanding research in clinical medicine",
+      "significance": "major",
+      "institution": "Pfizer Switzerland"
+    },
+    {
+      "year": 2016,
+      "name": "EAU Section of Urological Research Poster Award",
+      "category": "Research Presentation",
+      "description": "Best poster presentation at European Association of Urology conference",
+      "significance": "international",
+      "institution": "European Association of Urology"
+    },
+    {
+      "year": 2016,
+      "name": "Schweizerische Gesellschaft für Urologie Poster Award",
+      "category": "Research Presentation",
+      "description": "Best poster at Swiss Society of Urology annual meeting",
+      "significance": "national",
+      "institution": "Swiss Society of Urology"
+    },
+    {
+      "year": 2014,
+      "name": "Gesellschaft für Pathologie Award for Outstanding Dissertation",
+      "category": "Academic Excellence",
+      "description": "Recognition for exceptional MD dissertation on miR-17-92 cluster in osteosarcoma",
+      "significance": "major",
+      "institution": "Swiss Society of Pathology"
+    },
+    {
+      "year": 2013,
+      "name": "Schweizerische Gesellschaft für Urologie Poster Award",
+      "category": "Research Presentation",
+      "description": "Best poster presentation on prostate cancer research",
+      "significance": "national",
+      "institution": "Swiss Society of Urology"
+    }
+  ],
+  "recognition": [
+    {
+      "type": "Leadership",
+      "description": "Led PHC Analytics Methodology Group at Roche",
+      "year": 2024
+    },
+    {
+      "type": "Innovation",
+      "description": "Pioneered first cross-continental federated analysis at Roche",
+      "year": 2024
+    },
+    {
+      "type": "Mentorship",
+      "description": "Supervised 12 students and junior researchers",
+      "years": "2015-2024"
+    }
+  ]
+}

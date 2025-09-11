@@ -1,0 +1,60 @@
+{
+  "personal": {
+    "name": "Joel Federer-Gsponer",
+    "title": "Principal Data Scientist",
+    "currentEmployer": "Hoffmann-La Roche",
+    "location": "Duggingen, Switzerland",
+    "age": 39,
+    "birthDate": "1985-04-08",
+    "nationality": "Swiss",
+    "email": "joel.federer@roche.com",
+    "linkedIn": "joel-federer-gsponer",
+    "github": "jfederer"
+  },
+  "family": {
+    "status": "Father of two",
+    "children": [
+      {
+        "name": "Soria",
+        "age": 7
+      },
+      {
+        "name": "Finja",
+        "age": 5
+      }
+    ]
+  },
+  "hobbies": [
+    {
+      "name": "Making/Electronics",
+      "description": "Building electronic projects and DIY creations",
+      "icon": "🔧"
+    },
+    {
+      "name": "Boxing",
+      "description": "Regular boxing training for fitness and discipline",
+      "icon": "🥊"
+    },
+    {
+      "name": "Cooking",
+      "description": "Exploring culinary arts and international cuisines",
+      "icon": "👨‍🍳"
+    },
+    {
+      "name": "Improv Theater",
+      "description": "Performing improvisational comedy and theater",
+      "icon": "🎭"
+    }
+  ],
+  "taglines": [
+    "From Bench to Bytes: Physician-Scientist Pioneering Data Science",
+    "Bridging Medicine and Machine Learning",
+    "Transforming Healthcare Through Federated Analytics",
+    "MD + PhD + Data Science = Precision Medicine Innovation"
+  ],
+  "bio": {
+    "short": "Principal Data Scientist at Roche with unique MD-PhD background, pioneering federated learning for global pharmaceutical research. 28 publications, 1280+ citations.",
+    "medium": "Joel Federer-Gsponer is a Principal Data Scientist at Hoffmann-La Roche, bringing a unique combination of medical training (MD), research expertise (PhD), and data science leadership to pharmaceutical innovation. With 28 publications and over 1,280 citations, he pioneered the first cross-continental federated analysis at Roche and leads biomarker discovery initiatives for precision medicine.",
+    "long": "Dr. Joel Federer-Gsponer represents a new generation of physician-scientists who bridge the gap between clinical medicine and computational innovation. After completing his medical degree and MD-PhD at the University of Basel, followed by residencies in internal medicine, surgery, and urology, Joel made a strategic transition to data science at Hoffmann-La Roche. As Principal Data Scientist, he has pioneered federated learning approaches that enable privacy-preserving global collaboration, led major biomarker discovery projects including CUPISCO, and developed innovative tools like TIBET for exploratory analysis. His unique background combining deep medical knowledge with advanced computational skills has resulted in 28 high-impact publications and recognition including the prestigious Pfizer Research Prize. A father of two and passionate about making, boxing, cooking, and improv theater, Joel continues to push the boundaries of precision medicine through innovative data science approaches."
+  }
+}

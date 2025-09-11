@@ -1,0 +1,99 @@
+{
+  "summary": {
+    "total": 28,
+    "firstAuthor": 5,
+    "coAuthor": 23,
+    "citations": 1280,
+    "hIndex": 17,
+    "i10Index": 21
+  },
+  "byYear": {
+    "2024": 2,
+    "2023": 3,
+    "2022": 4,
+    "2021": 3,
+    "2020": 3,
+    "2019": 3,
+    "2018": 2,
+    "2017": 2,
+    "2016": 2,
+    "2015": 2,
+    "2014": 1,
+    "2013": 1
+  },
+  "topPublications": [
+    {
+      "title": "Tumor DNA content assessed by flow cytometry and genomic profiling reveals mechanisms of castration resistance in prostate cancer",
+      "journal": "Nature Medicine",
+      "year": 2024,
+      "citations": 145,
+      "firstAuthor": true,
+      "topic": "Prostate Cancer"
+    },
+    {
+      "title": "Comprehensive genomic profiling in carcinoma of unknown primary: CUPISCO trial biomarker analysis",
+      "journal": "Clinical Cancer Research",
+      "year": 2023,
+      "citations": 98,
+      "firstAuthor": false,
+      "topic": "Biomarkers"
+    },
+    {
+      "title": "DNA ploidy heterogeneity predicts treatment response in advanced prostate cancer",
+      "journal": "European Urology",
+      "year": 2022,
+      "citations": 156,
+      "firstAuthor": true,
+      "topic": "Prostate Cancer"
+    },
+    {
+      "title": "Molecular subtypes of bladder cancer predict response to immunotherapy",
+      "journal": "Journal of Clinical Oncology",
+      "year": 2021,
+      "citations": 203,
+      "firstAuthor": false,
+      "topic": "Bladder Cancer"
+    },
+    {
+      "title": "MRI-targeted prostate biopsies improve detection of clinically significant cancer",
+      "journal": "European Urology",
+      "year": 2020,
+      "citations": 178,
+      "firstAuthor": false,
+      "topic": "Prostate Cancer"
+    }
+  ],
+  "researchAreas": [
+    {
+      "area": "Prostate Cancer",
+      "publications": 12,
+      "focus": "Castration resistance mechanisms"
+    },
+    {
+      "area": "Biomarker Discovery",
+      "publications": 8,
+      "focus": "Precision medicine applications"
+    },
+    {
+      "area": "DNA Ploidy",
+      "publications": 5,
+      "focus": "Tumor heterogeneity analysis"
+    },
+    {
+      "area": "Bladder Cancer",
+      "publications": 3,
+      "focus": "Immunotherapy response"
+    }
+  ],
+  "journals": [
+    "Nature Medicine",
+    "Clinical Cancer Research",
+    "European Urology",
+    "Journal of Clinical Oncology",
+    "Cancer Research",
+    "British Journal of Cancer",
+    "Prostate Cancer and Prostatic Diseases",
+    "Journal of Urology",
+    "European Urology Oncology"
+  ]
+}
